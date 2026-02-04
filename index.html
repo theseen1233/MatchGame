@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Match Game</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1>Welcome To The Card Memory Match Game!</h1>
+    <h2 id="instruction-head">Instructions:</h2>
+    <ol id="info">
+        <li>Click on a card to see its hidden image</li>
+        <li>Every 2nd click will check if your 2 recent clicks match images</li>
+        <li>You cannot match the same card with itself</li>
+        <li>You cannot click cards that were already matched with its pair</li>
+        <li>You must wait for images of incorrect matches to reset before attempting again</li>
+        <li>Match all cards to finish the game, lower scores are better</li>
+    </ol>
+    <div>
+        <button onclick="clicked(this)" class="BrooklynTech" id="1"></button>
+        <button onclick="clicked(this)" class="Gojo" id="2"></button>
+        <button onclick="clicked(this)" class="Earth" id="3"></button>
+        <button onclick="clicked(this)" class="Notebook" id="4"></button>
+    </div>
+    <div>
+        <button onclick="clicked(this)" class="Gojo" id="5"></button>
+        <button onclick="clicked(this)" class="Earth" id="6"></button>
+        <button onclick="clicked(this)" class="Ball" id="7"></button>
+        <button onclick="clicked(this)" class="PC" id="8"></button>
+    </div>
+    <div>
+        <button onclick="clicked(this)" class="PC" id="9"></button>
+        <button onclick="clicked(this)" class="Cat" id="10"></button>
+        <button onclick="clicked(this)" class="YouTube" id="11"></button>
+        <button onclick="clicked(this)" class="BrooklynTech" id="12"></button>
+    </div>
+    <div>
+        <button onclick="clicked(this)" class="YouTube" id="13"></button>
+        <button onclick="clicked(this)" class="Notebook" id="14"></button>
+        <button onclick="clicked(this)" class="Cat" id="15"></button>
+        <button onclick="clicked(this)" class="Ball" id="16"></button>
+    </div>
+    <h2 id="score">Score: 0</h2>
+    <h3 id="comment"></h3>
+    <button onclick="reset()" id="reset">Reset</button>
+    <script src="index.js"></script>
+</body>
+</html>
